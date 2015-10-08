@@ -17,6 +17,11 @@ The core databases are accessible by all modules. The schema for a core database
 
 ### RIN-Keyed Databases
 * User Session Keys
+
+| Key | Value |
+| ---- | ---- |
+| RIN | SessionKey1, SessionKey2, SessionKey3, ... |
+
 * User Login Modules 
 * User Registered Classes
 * User Friend RINs
