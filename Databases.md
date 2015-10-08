@@ -16,17 +16,46 @@ Databases that can key to individual users should use the RIN as the only key, w
 The core databases are accessible by all modules. The schema for a core database cannot be modified without breaking multiple modules. 
 
 ### RIN-Keyed Databases
-* User Session Keys
+#### User Session Keys
 
 | Key | Value |
 | ---- | ---- |
 | RIN | SessionKey1, SessionKey2, SessionKey3, ... |
 
-* User Login Modules 
-* User Registered Classes
-* User Friend RINs
+#### User Login Modules 
+
+| Key | Value |
+| ---- | ---- |
+| RIN | InternalLogin, FacebookLogin, GoogleLogin, CASLogin, ... |
+
+#### User Registered Classes
+
+
+| Key | Value |
+| ---- | ---- |
+| RIN | ClassHash, ClassHash, ... |
+
+#### User Friend RINs
+
+| Key | Value |
+| ---- | ---- |
+| RIN | RIN, RIN, ... |
 
 ### Class-Hash-Keyed Databases
-* Registered Users
-* Class Hours
-* Class Professor
+#### Registered Users
+
+| Key | Value |
+| ---- | ---- |
+| ClassHash | RIN, RIN, ... |
+
+#### Class Hours
+
+| Key | Value |
+| ---- | ---- |
+| ClassHash | Hours1, Hours2, ... |
+
+#### Class Professor
+
+| Key | Value |
+| ---- | ---- |
+| ClassHash | ProfessorName1, ProfessorName2, ... |
