@@ -13,11 +13,14 @@ Separate modules accessing the same database should use separate REST API entry-
 # Databases
 Databases that can key to individual users should use the RIN as the only key, whenever possible. Databases that can key to individual classes should use a "hash" of the RPI registrar's semester hash (e.g. zs201509) and the class CRN, separated by a period (e.g. `zs201509.87209` represents CRN 87209 in the Fall 2015 semester).  
 ## Core Databases
+The core databases are accessible by all modules. The schema for a core database cannot be modified without breaking multiple modules. 
+
 ### RIN-Keyed Databases
 * User Session Keys
 * User Login Modules 
 * User Registered Classes
 * User Friend RINs
+
 ### Class-Hash-Keyed Databases
 * Registered Users
 * Class Hours
