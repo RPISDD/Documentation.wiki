@@ -16,4 +16,9 @@ Some websites to look at:
 * <http://component.kitchen/components>
 
 # TimeShift and Polymer
-TODO
+The goal for the TimeShift web front-end is to create a framework for "modules," extensions that exploit new or existing databases to provide useful information and/or interactions to the end-user. These modules should, as much as possible, provide a consistent experience. 
+
+The [Polymer Starter Kit](https://github.com/polymerelements/polymer-starter-kit) provides a good starting-point for the project. 
+
+## Module Element
+TimeShift could create a re-usable "Module-Page" element, corresponding to a generic "page." Individual modules could, then, nest this element and use a public API for the Module-Page to add their own content, using DOM manipulation.
