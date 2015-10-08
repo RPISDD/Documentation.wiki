@@ -20,5 +20,13 @@ The goal for the TimeShift web front-end is to create a framework for "modules,"
 
 The [Polymer Starter Kit](https://github.com/polymerelements/polymer-starter-kit) provides a good starting-point for the project. 
 
-## Module Element
-TimeShift could create a re-usable "Module-Page" element, corresponding to a generic "page." Individual modules could, then, nest this element and use a public API for the Module-Page to add their own content, using DOM manipulation.
+## Module-Page Element
+TimeShift could create a re-usable "Module-Page" element, corresponding to a generic "page." Individual modules could, then, nest this element and use a public API for the Module-Page to add their own content, using DOM manipulation. This re-usable element will get its own GitHub repository, and will be instantiated by each custom element created for each Module page. 
+
+For example: The Friends Module page will instantiate a copy of the re-usable Module-Page element, then use the Module-Page element's methods to customize the page to be specific for the module.
+
+## Module-Card Element
+When the user first logs into the TimeShift application, she/he will be presented with a "Dashboard," listing the available modules, information about those modules. Each module will get its own paper-card on the dashboard. The Module-Card element will wrap around the paper-card Polymer element, and otherwise follow the same principles as the Module-Page element.
+
+## Data Elements
+Global application state, such as the user's RIN, will be stored in individual custom elements with getter and setter methods. These data elements can be accessed using the JavaScript `querySelector()` method, explained here: <http://www.sitepoint.com/access-member-functions-polymer-elements/>.
