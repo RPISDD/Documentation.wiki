@@ -20,6 +20,12 @@ The goal for the TimeShift web front-end is to create a framework for "modules,"
 
 The [Polymer Starter Kit](https://github.com/polymerelements/polymer-starter-kit) provides a good starting-point for the project. 
 
+TimeShift will create two types of elements: re-usable and custom. Re-usable elements will be instantiated repeatedly throughout the TimeShift app, whereas most custom elements will be instantiated at most once. 
+
+Custom elements will be stored in the app/elements folder. A new custom element can be created using the [Yeoman Polymer Generator](https://github.com/yeoman/generator-polymer) with the command `yo polymer:element [name of new element]`. 
+
+Re-usable elements will be published to individual GitHub repositories and imported through [Bower](http://bower.io/). Yeoman can scaffold a new re-usable elements; this process is involved and should not be done from within the main StaticWeb repository. 
+
 ## Module-Page Element
 TimeShift could create a re-usable "Module-Page" element, corresponding to a generic "page." Individual modules could, then, nest this element and use a public API for the Module-Page to add their own content, using DOM manipulation. This re-usable element will get its own GitHub repository, and will be instantiated by each custom element created for each Module page. 
 
