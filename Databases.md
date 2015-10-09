@@ -6,7 +6,7 @@ The front-end will access DynamoDB through the TimeShift Node.JS middleware laye
 Each module can have one or more databases associated with it, and can access core databases. A module must not access or modify databases belonging to other modules. 
 
 ## REST API
-The [REST API](http://rest.elkstein.org/) will be structured like so: `https://api.timeshift.info/[module-name]/[database-name]?[key1]=[key1-val]&[key2]=[key2-val]`. 
+The [REST API](http://rest.elkstein.org/) will be structured like so: `https://api.timeshift.info/[module-name]/[database-name]?[key1]=[key1-val]&[key2]=[key2-val]`. Most, if not all, databases should have exactly one key, so the `&[key2]=[key2-val]` part of the URL can be omitted.
 
 Separate modules accessing the same database should use separate REST API entry-points. For example, the Facebook Friends module and the Google+ module might both access the `Foo` database. In this case, the Facebook module would GET from `https://api.timeshift.info/FacebookFriends/Foo?Bar=12` while the Google+ module will GET from `https://api.timeshift.info/GooglePlus/Foo?Bar=12`. This ensures that changes to one module's API do not break the functionality of another module.
 
