@@ -13,6 +13,8 @@ All lambda instances will execute the same request handler. The request handler 
 Node.JS allows multiple approaches to inheritance. We will use util.inherits from the Node.JS util module and will use the java-esque pattern of having one file per "public" class. 
 ## Module factory
 Inputs: name of calling lambda function
+
 Returns: module object
+
 Maps from lambda function name to appropriate module.
 ## Database Classes
