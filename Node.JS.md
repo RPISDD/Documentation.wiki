@@ -26,17 +26,38 @@ Returns: database object
 
 ## Module Class
 Parent class for specific implementations for each TimeShift module
+
 ### Methods
 - init(Request, Reply, ErrorHandler)
 - run()
+
 ## Request Class
 Contains user token, context object. We may need to add more information, as necessary.
+
 ## Reply
 Internally stringify object
+
 ### Methods
 - init(Request)
 - send(reply_object)
+
 ## ErrorHandler
 - init(Request)
 - fail(message_string)
-## Database Classes
+
+## DatabaseAccessor Classes
+### Methods
+- setUser(User)
+- get(key)
+- set(key, value)
+- delete(key)
+
+### Properties
+- Authenticator
+
+## User Class
+### Properties
+- RIN
+- Token
+- CRNs (optional)
+- Friends (optional)
