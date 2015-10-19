@@ -24,4 +24,19 @@ Returns: database object
 
 - First looks at global map of databases. If no database found, then looks at local map
 
+## Module Class
+Parent class for specific implementations for each TimeShift module
+### Methods
+- init(Request, Reply, ErrorHandler)
+- run()
+## Request Class
+Contains user token, context object. We may need to add more information, as necessary.
+## Reply
+Internally stringify object
+### Methods
+- init(Request)
+- send(reply_object)
+## ErrorHandler
+- init(Request)
+- fail(message_string)
 ## Database Classes
