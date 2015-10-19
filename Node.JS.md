@@ -1,6 +1,5 @@
 # Directory Structure
 ## lib
-
 All classes will be placed in /lib of the repository. Each module will have its own folder in /lib. All shared classes that we will write for the modules will live in /lib/shared.
 
 # Lambda Integration
