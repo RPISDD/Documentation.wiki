@@ -16,5 +16,11 @@ Inputs: name of calling lambda function
 
 Returns: module object
 
+## Database Factory
+Input: string with database name, reference to local map from strings to database
+Returns: database object
+
+- First looks at global map of databases. If no database found, then looks at local map
+
 Maps from lambda function name to appropriate module.
 ## Database Classes
