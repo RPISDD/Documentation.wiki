@@ -61,3 +61,8 @@ Internally stringify object
 - Token
 - CRNs (optional)
 - Friends (optional)
+
+##Authenticator Class
+Associated with a database. Given a user and the key they would like to look up, check if they are allowed to do so. This can be extended by a module if the base logic for authentication is not sufficient or appropriate. 
+###Methods
+- authenticate(user,key)
