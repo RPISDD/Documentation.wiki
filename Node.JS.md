@@ -50,7 +50,7 @@ Internally stringify object
 - setUser(User)
 - get(key)
 - set(key, value)
-- delete(key)
+- deleteEntry(key)
 
 ### Properties
 - Authenticator
