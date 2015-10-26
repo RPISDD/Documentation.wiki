@@ -32,17 +32,17 @@ Parent class for specific implementations for each TimeShift module
 - run()
 
 ## Request Class
-Contains user token, context object. We may need to add more information, as necessary.
+Contains user token, event object, context object. 
 
 ## Reply
 Internally stringify object
 
 ### Methods
-- init(Request)
+- init(request_object)
 - send(reply_object)
 
 ## ErrorHandler
-- init(Request)
+- init(request_object)
 - fail(message_string)
 
 ## DatabaseAccessor Classes
