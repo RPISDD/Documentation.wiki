@@ -1,4 +1,4 @@
-<http://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html>
+Supported Version of NodeJS: <http://docs.aws.amazon.com/lambda/latest/dg/current-supported-versions.html>
 
 # Directory Structure
 ## lib
@@ -68,3 +68,12 @@ Internally stringify object
 Associated with a database. Given a user and the key they would like to look up, check if they are allowed to do so. This can be extended by a module if the base logic for authentication is not sufficient or appropriate. 
 ###Methods
 - authenticate(user,key)
+
+# Uploading a Module To Lambda
+Step-by-step screenshots: <http://imgur.com/a/2aLAP>
+
+To upload a module branch to Lambda, simply zip the contents of the directory up, and create a new Lambda instance from the AWS console. Name the new Lambda function after the module and set it to the lambda_dynamo IAM Role. 
+
+This will get you a new Lambda function, but you will still need to create and publish the function as a Resource with Methods using API Gateway for the lambda instance to be accessible. The step-by-step for that can be found here: <http://imgur.com/a/nALvL>
+
+NOTE: the step-by-step screenshots do not show an index.js, but an index.js file is required for Lambda to work.
