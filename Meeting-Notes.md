@@ -1,6 +1,7 @@
 # Monday November 9
 ## Agenda
 * Review bugs
+    * <https://github.com/RPISDD/Documentation/issues?q=is%3Aopen+is%3Aissue+label%3Abug>
 * Go over what needs to be cleaned up following stakeholder push
     * REST API
     * Comments, style
