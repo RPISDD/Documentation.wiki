@@ -14,4 +14,5 @@
     * Friendlist permissions snag
         * Cannot show friends unless friends also have app. Do we add Facebook signup to signup process?
     * Adding database
+* Module-card refactor
 * Time-frames for completion of open tasks
