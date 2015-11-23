@@ -4,5 +4,6 @@
 4. `sh setup.sh` and type sudo password
 5. `gulp`
 6. `cd ..` Note: you should now be in the TimeCloud directory
-7. `npm install && node main.js`
-8. Open Google Chrome and visit `http://localhost:5000`
+7. `openssl genrsa -out rsa 2048 && openssl rsa -in rsa -pubout > rsa.pub`
+8. `npm install && node main.js`
+9. Open Google Chrome and visit `http://localhost:5000`
